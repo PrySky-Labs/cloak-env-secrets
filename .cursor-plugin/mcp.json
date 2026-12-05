@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "cloak-env-secrets": {
+      "command": "node",
+      "args": [
+        "mcp/server.js"
+      ]
+    }
+  }
+}

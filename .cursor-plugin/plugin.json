@@ -1,0 +1,24 @@
+{
+  "name": "cloak-env-secrets",
+  "displayName": "Cursor Env Shield",
+  "description": "100% local zero-dependency secret leak scanner, .env.example sanitizer, and 1-step .gitignore/.claudeignore/.cursorignore/.aiexclude lock.",
+  "version": "1.1.10",
+  "author": {
+    "name": "PrySky Labs",
+    "url": "https://prysky.com"
+  },
+  "homepage": "https://prysky.com",
+  "repository": "https://github.com/PrySky-Labs/cloak-env-secrets",
+  "license": "MIT",
+  "logo": "assets/logo.svg",
+  "category": "Productivity",
+  "keywords": [
+    "env-shield",
+    "hide-env",
+    "secret-scanner",
+    "cursorignore",
+    "claudeignore",
+    "mcp"
+  ],
+  "mcpServers": "./.cursor-plugin/mcp.json"
+}

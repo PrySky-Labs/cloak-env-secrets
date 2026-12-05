@@ -1,0 +1,23 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.PrySky-Labs/cloak-env-secrets",
+  "title": "Env Hide & AI Shield",
+  "description": "100% local secret leak scanner, .env.example generator & AI ignore lock.",
+  "version": "1.1.10",
+  "websiteUrl": "https://prysky.com",
+  "repository": {
+    "url": "https://github.com/PrySky-Labs/cloak-env-secrets",
+    "source": "github"
+  },
+  "packages": [
+    {
+      "registryType": "mcpb",
+      "identifier": "https://github.com/PrySky-Labs/cloak-env-secrets/releases/download/v1.1.10/cloak-env-secrets.mcpb",
+      "version": "1.1.10",
+      "fileSha256": "f282e00e5b277b675f77ea14ecea4cebe1bd6079977ae8eb388ada8a8308b0b8",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}
