@@ -1,6 +1,6 @@
 {
   "name": "cloak-env-secrets",
-  "description": "Claude Code Env Shield — 100% local zero-dependency secret leak scanner, .env.example sanitizer, and 1-step .gitignore/.claudeignore/.cursorignore/.aiexclude lock.",
+  "description": "Env Shield — 100% local zero-dependency secret leak scanner, .env.example sanitizer, and 1-step .gitignore/.claudeignore/.cursorignore/.aiexclude lock.",
   "version": "1.1.10",
   "author": {
     "name": "PrySky Labs",
