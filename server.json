@@ -3,7 +3,7 @@
   "name": "io.github.PrySky-Labs/cloak-env-secrets",
   "title": "Env Shield",
   "description": "100% local secret leak scanner, .env.example generator & AI ignore lock.",
-  "version": "1.1.10",
+  "version": "1.1.11",
   "websiteUrl": "https://prysky.com",
   "repository": {
     "url": "https://github.com/PrySky-Labs/cloak-env-secrets",
@@ -12,9 +12,9 @@
   "packages": [
     {
       "registryType": "mcpb",
-      "identifier": "https://github.com/PrySky-Labs/cloak-env-secrets/releases/download/v1.1.10/cloak-env-secrets.mcpb",
-      "version": "1.1.10",
-      "fileSha256": "f282e00e5b277b675f77ea14ecea4cebe1bd6079977ae8eb388ada8a8308b0b8",
+      "identifier": "https://github.com/PrySky-Labs/cloak-env-secrets/releases/download/v1.1.11/cloak-env-secrets.mcpb",
+      "version": "1.1.11",
+      "fileSha256": "7530965b3de5de4b2a702ec6e8c0118b90a25d73c794ed8f62d94ddbdee82259",
       "transport": {
         "type": "stdio"
       }
