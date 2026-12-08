@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 'use strict';
 const core = require('../lib/shield-core');
-const SERVER_INFO = { name: 'cloak-env-secrets', version: '1.1.10' };
+const SERVER_INFO = { name: 'cloak-env-secrets', version: '1.1.12' };
 const TOOLS = [
   {
     name: 'env_shield_scan',

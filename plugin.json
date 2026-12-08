@@ -1,7 +1,7 @@
 {
   "name": "cloak-env-secrets",
   "displayName": "Env Shield",
-  "version": "1.1.11",
+  "version": "1.1.12",
   "description": "100% local zero-dependency secret leak scanner, .env.example sanitizer, and 1-step .gitignore/.claudeignore/.cursorignore/.aiexclude lock.",
   "logo": "assets/logo.svg",
   "author": {
