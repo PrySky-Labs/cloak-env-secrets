@@ -2,7 +2,7 @@
 
 ![Env Shield Demo](https://raw.githubusercontent.com/alter7/alter7/main/cloak-env-secrets-demo.gif)
 
-*[Full product overview & documentation at **prysky.com**](https://prysky.com)*
+*[Full product overview & documentation at **prysky.com/extensions/hide-env-secrets/**](https://prysky.com/extensions/hide-env-secrets/)*
 
 ---
 
@@ -48,4 +48,4 @@ gemini extensions install https://github.com/PrySky-Labs/cloak-env-secrets
 - **Redacted Workspace Leak Audit (`env_shield_scan`):** Detects hardcoded OpenAI, Anthropic, Gemini, GitHub, AWS, Slack, and DB credentials without echoing raw secret values into AI chat context.
 - **1-Step Git & AI Ignore Shield (`env_shield_protect_ignores`):** Locks `.env`, `.pem`, and `.key` across `.gitignore`, `.claudeignore`, `.cursorignore`, and `.aiexclude`.
 - **Safe Template Builder (`env_shield_generate_example`):** Generates shareable `.env.example` files with comments preserved and secrets stripped.
-- **Full Guides & Overview:** Step-by-step documentation at **[prysky.com](https://prysky.com)**.
+- **Full Guides & Overview:** Step-by-step documentation at **[prysky.com/extensions/hide-env-secrets/](https://prysky.com/extensions/hide-env-secrets/)**.

@@ -7,7 +7,7 @@
     "name": "PrySky Labs",
     "url": "https://prysky.com"
   },
-  "homepage": "https://prysky.com",
+  "homepage": "https://prysky.com/extensions/hide-env-secrets/",
   "repository": "https://github.com/PrySky-Labs/cloak-env-secrets",
   "license": "MIT",
   "logo": "assets/logo.svg",

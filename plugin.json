@@ -8,7 +8,7 @@
     "name": "PrySky Labs",
     "url": "https://prysky.com"
   },
-  "homepage": "https://prysky.com",
+  "homepage": "https://prysky.com/extensions/hide-env-secrets/",
   "repository": "https://github.com/PrySky-Labs/cloak-env-secrets",
   "suggestedPrompts": [
     "Scan this workspace for hardcoded API keys or unignored .env files without revealing raw secrets",
